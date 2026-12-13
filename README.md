@@ -397,8 +397,10 @@ and should not be exposed publicly as a production service.
 
 ## Postman Documentation
 
-Public Postman documentation link will be added after
-the collection is published.
+The complete API documentation, including example requests
+and responses, is available at:
+
+https://documenter.getpostman.com/view/60134136/2sBYPy2BRw
 
 ## Author
 
