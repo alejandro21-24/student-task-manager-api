@@ -3,6 +3,7 @@ const express = require('express');
 const studentRoutes = require('./routes/students');
 const courseRoutes = require('./routes/courses');
 const taskRoutes = require('./routes/tasks');
+const authRoutes = require('./routes/auth');
 
 const logger = require('./middleware/logger');
 const errorHandler = require('./middleware/errorHandler');
@@ -17,8 +18,9 @@ app.use(express.json());
 app.get('/', (req, res) => {
     res.status(200).json({
         message: 'Welcome to Student Task Manager API',
-        version: '1.0.0',
+        version: '2.0.0',
         endpoints: {
+            authentication: '/api/auth',
             students: '/api/students',
             courses: '/api/courses',
             tasks: '/api/tasks'
@@ -27,6 +29,7 @@ app.get('/', (req, res) => {
 });
 
 // API routes
+app.use('/api/auth', authRoutes);
 app.use('/api/students', studentRoutes);
 app.use('/api/courses', courseRoutes);
 app.use('/api/tasks', taskRoutes);
