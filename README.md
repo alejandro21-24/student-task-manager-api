@@ -223,7 +223,7 @@ https://documenter.getpostman.com/view/60134136/2sBYPy2BRw
 
 Deployment platform: Render.
 
-Production URL: To be added after deployment.
+(https://student-task-manager-api-yjla.onrender.com)
 
 SQLite storage requires persistent storage to retain data across production restarts and redeployments.
 
