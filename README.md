@@ -221,11 +221,13 @@ https://documenter.getpostman.com/view/60134136/2sBYPy2BRw
 
 ## Deployment
 
-Deployment platform: Render.
+The Student Task Manager API is deployed on Render.
 
-(https://student-task-manager-api-yjla.onrender.com)
+Production URL: https://student-task-manager-api-yjla.onrender.com
 
-SQLite storage requires persistent storage to retain data across production restarts and redeployments.
+The application uses environment variables for secure JWT authentication and SQLite for relational database management.
+
+The free Render instance uses ephemeral storage, which means database records may be lost during restarts or redeployments.
 
 ## Security
 
